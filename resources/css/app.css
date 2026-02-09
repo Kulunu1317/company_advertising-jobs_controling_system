@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-slate-50 text-slate-900;
+        font-family: theme("fontFamily.body");
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        font-family: theme("fontFamily.heading");
+    }
+
+    body.theme-dark {
+        @apply bg-slate-950 text-slate-100;
+    }
+}
+
+@layer components {
+    .btn {
+        @apply inline-flex items-center justify-center rounded-full px-5 py-2 text-sm font-semibold transition;
+    }
+
+    .btn-primary {
+        @apply btn bg-brand-600 text-white hover:bg-brand-700 shadow-sm;
+    }
+
+    .btn-secondary {
+        @apply btn bg-white text-slate-700 hover:text-slate-900 border border-slate-200;
+    }
+
+    .btn-danger {
+        @apply btn bg-rose-600 text-white hover:bg-rose-700;
+    }
+
+    .card {
+        @apply rounded-3xl border border-slate-200 bg-white p-6 shadow-sm;
+    }
+
+    .card-dark {
+        @apply border-slate-800 bg-slate-900 shadow-none;
+    }
+
+    .input {
+        @apply w-full rounded-2xl border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-200;
+    }
+
+    .select {
+        @apply input;
+    }
+
+    .badge {
+        @apply inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600;
+    }
+}
